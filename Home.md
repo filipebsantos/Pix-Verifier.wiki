@@ -48,5 +48,5 @@ Agora se for colocado `%999` no campo de busca, o sistema vai retornar os regist
 |R$ 142,90|Zé|15/01/2024 17:31:33| **999**.666.444-33 |
 |R$ 36,10|Maria|19/01/2024 12:13:07| 777.55**9.99**8-88 |
 
-> ## **A lógica acima também se aplica nas buscas quando o critério é o E2EID!**
+> ### **A lógica acima também se aplica nas buscas quando o critério é o E2EID!**
 
